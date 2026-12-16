@@ -1,3 +1,8 @@
+Version 1.10.0 (2026-12-16)
+-------------------
+- removed support for Python 3.10
+
+
 Version 1.9.0 (2026-09-17)
 -------------------
 - updated dependencies

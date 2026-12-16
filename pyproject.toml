@@ -4,7 +4,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "pyucrio"
-version = "1.9.0"
+version = "1.10.0"
 description = "Python library supporting data access and analysis for riometer instrument data"
 readme = "README.md"
 homepage = "https://github.com/ucalgary-srs/pyUCRio"
@@ -42,23 +42,14 @@ keywords = [
 "UCalgary SRS Open Data Platform" = "https://data.phys.ucalgary.ca"
 
 [tool.poetry.dependencies]
-python = ">=3.10"
+python = ">=3.11"
 humanize = "^4.4.0"
 texttable = "^1.6.4"
 aacgmv2 = "^2.6.2"
-numpy = [
-    {version = ">=1.21.0,<2.3.0", python = ">=3.10,<3.11"},
-    {version = ">=1.21.0,<3.0.0", python = ">=3.11"}
-]
-matplotlib = [
-    {version = "^3.5.0", python = ">=3.10"}
-]
-pyproj = [
-    {version = "^3.7.0", python = ">=3.10"}
-]
-cartopy = [
-    {version = ">=0.24.0,<1.0.0", python = ">=3.10"}
-]
+numpy = ">=1.21.0,<3.0.0"
+matplotlib = "^3.5.0"
+pyproj = "^3.7.0"
+cartopy = ">=0.24.0,<1.0.0"
 pyucalgarysrs = "^1.27.0"
 
 [tool.poetry.group.dev.dependencies]
